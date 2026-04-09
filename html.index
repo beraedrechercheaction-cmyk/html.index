@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Arcane des Cieux | Voyance & Guidance Spirituelle au Togo</title>
+    <meta name="description" content="Découvrez L'Arcane des Cieux, cabinet de voyance et guidance spirituelle au Togo. Livres PDF ésotériques, conseils et éclairages mystiques.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- CHARTE GRAPHIQUE & VARIABLES --- */
+        :root {
+            --deep-blue: #0a0e17;
+            --gold: #b59410;
+            --amethyst: #9b59b6;
+            --off-white: #f4f4f4;
+            --whatsapp-green: #25D366;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--deep-blue);
+            color: var(--off-white);
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .mystic-font {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* --- LAYOUT --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(181, 148, 16, 0.1);
+        }
+
+        /* --- HEADER --- */
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background: radial-gradient(circle, #1a2236 0%, #0a0e17 100%);
+        }
+
+        .logo-title {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 15px rgba(181, 148, 16, 0.6);
+            animation: glow 3s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(181, 148, 16, 0.4); }
+            to { text-shadow: 0 0 25px rgba(181, 148, 16, 0.9), 0 0 5px #fff; }
+        }
+
+        /* --- ADS PLACEHOLDERS --- */
+        .ads-placeholder {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px dashed var(--gold);
+            margin: 30px auto;
+            text-align: center;
+            padding: 20px;
+            color: var(--gold);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            max-width: 728px;
+            border-radius: 8px;
+        }
+
+        /* --- CABINET SECTION --- */
+        .cabinet-flex {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .cabinet-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .cabinet-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .payment-methods {
+            margin: 20px 0;
+            font-weight: 600;
+            color: var(--amethyst);
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: var(--whatsapp-green);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        /* --- SHOP SECTION --- */
+        .shop-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-card {
+            background: linear-gradient(145deg, #121826, #0a0e17);
+            border: 1px solid var(--amethyst);
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(155, 89, 182, 0.2);
+        }
+
+        .product-card i {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .price {
+            display: block;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .btn-buy {
+            display: block;
+            background: var(--amethyst);
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .btn-buy:hover {
+            background: #8e44ad;
+        }
+
+        /* --- BLOG SECTION --- */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .article-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid var(--gold);
+            transition: var(--transition);
+        }
+
+        .article-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            cursor: pointer;
+        }
+
+        .article-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .article-card p {
+            font-size: 0.95rem;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        .read-more {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #05070a;
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            margin: 0 15px;
+            color: #888;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        /* --- FLOATING WHATSAPP --- */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp-green);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .logo-title { font-size: 2rem; }
+            .cabinet-flex { text-align: center; }
+            section { padding: 50px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo-title">L'Arcane des Cieux</h1>
+            <p class="mystic-font" style="letter-spacing: 2px;">Voyance & Guidance Spirituelle</p>
+        </div>
+    </header>
+
+    <!-- Pub Haut -->
+    <div class="container">
+        <div class="ads-placeholder">
+            <!-- Remplacez ce div par votre code Google AdSense -->
+            <p>Espace Publicitaire - Google AdSense (Bannière Haut)</p>
+        </div>
+    </div>
+
+    <!-- Section Cabinet -->
+    <section id="cabinet">
+        <div class="container">
+            <div class="cabinet-flex">
+                <div class="cabinet-text">
+                    <h2>Éclairez Votre Chemin</h2>
+                    <p>Bienvenue dans l'enceinte mystique de <strong>L'Arcane des Cieux</strong>. Basé au Togo, notre cabinet vous propose des consultations de voyance profonde, des lectures d'âmes et une guidance spirituelle pour lever les voiles sur votre avenir et harmoniser vos énergies.</p>
+                    <div class="payment-methods">
+                        <i class="fa-solid fa-credit-card"></i> Paiements acceptés : T-Money & Moov Money
+                    </div>
+                    <a href="https://wa.me/22896342801?text=Bonjour, je souhaite prendre rendez-vous pour une consultation." class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Réserver ma Séance
+                    </a>
+                </div>
+                <div style="flex: 1; text-align: center;">
+                    <!-- Image symbolique ou illustration mystique -->
+                    <i class="fa-solid fa-crystal-ball" style="font-size: 15rem; color: var(--gold); opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pub Milieu -->
+    <div class="container">
+        <div class="ads-placeholder">
+            <!-- Remplacez ce div par votre code Google AdSense -->
+            <p>Espace Publicitaire - Google AdSense (Contenu Milieu)</p>
+        </div>
+    </div>
+
+    <!-- Boutique PDF -->
+    <section id="boutique" style="background: rgba(155, 89, 182, 0.05);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">La Bibliothèque Occulte</h2>
+            <div class="shop-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <i class="fa-solid fa-book-open"></i>
+                    <h3>Guide des Secrets Astral</h3>
+                    <p>Apprenez à décoder les messages des étoiles et à aligner vos chakras.</p>
+                    <span class="price">5 000 CFA</span>
+                    <a href="https://wa.me/22896342801?text=Bonjour, je souhaite acheter le livre : Guide des Secrets Astral (5000 CFA)" class="btn-buy">Acheter via WhatsApp</a>
+                </div>
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <i class="fa-solid fa-scroll"></i>
+                    <h3>Le Grimoire de l'Attraction</h3>
+                    <p>Maîtrisez la loi de l'attraction pour manifester l'abondance dans votre vie.</p>
+                    <span class="price">7 500 CFA</span>
+                    <a href="https://wa.me/22896342801?text=Bonjour, je souhaite acheter le livre : Le Grimoire de l'Attraction (7500 CFA)" class="btn-buy">Acheter via WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Articles (Blog) -->
+    <section id="blog">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Chroniques Spirituelles</h2>
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <h3>Les Heures Miroirs : Signification</h3>
+                    <p>Pourquoi voyez-vous souvent 11h11 ou 22h22 ? Découvrez les messages des anges...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <h3>Loi de l'Attraction : Mode d'emploi</h3>
+                    <p>Comment transformer vos pensées en réalité matérielle grâce à la vibration...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <h3>Rituels de Purification Maison</h3>
+                    <p>Éliminez les énergies négatives de votre foyer avec le sel et la sauge...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <h3>Comprendre son Signe Astral</h3>
+                    <p>Au-delà du soleil, découvrez l'importance de votre ascendant et de votre lune...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <h3>Le Pouvoir des Cristaux</h3>
+                    <p>Améthyste, Quartz rose, Citrine : Quel cristal pour quel besoin spirituel ?</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 6 -->
+                <article class="article-card">
+                    <h3>Méditation et Éveil Spirituel</h3>
+                    <p>Les étapes pour calmer l'esprit et entrer en contact avec son moi supérieur...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 7 -->
+                <article class="article-card">
+                    <h3>L'Art de la Divination</h3>
+                    <p>Tarot, Pendule, Oracle : Comment choisir l'outil adapté à vos questions ?</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 8 -->
+                <article class="article-card">
+                    <h3>L'Influence de la Lune</h3>
+                    <p>Comment les phases lunaires impactent vos émotions et vos projets...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 9 -->
+                <article class="article-card">
+                    <h3>Protection contre le Mauvais Œil</h3>
+                    <p>Méthodes ancestrales et modernes pour se protéger des énergies envieuses...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <!-- Article 10 -->
+                <article class="article-card">
+                    <h3>L'Énergie des Chakras</h3>
+                    <p>Guide complet pour débloquer vos centres énergétiques et retrouver la santé...</p>
+                    <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pub Bas -->
+    <div class="container">
+        <div class="ads-placeholder">
+            <!-- Remplacez ce div par votre code Google AdSense -->
+            <p>Espace Publicitaire - Google AdSense (Bannière Bas)</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="mystic-font" style="margin-bottom: 15px;">&copy; 2026 L'Arcane des Cieux - Tous droits réservés</p>
+            <div class="footer-links">
+                <a href="#">Politique de Confidentialité</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </div>
+            <p style="font-size: 0.7rem; color: #555;">Conçu avec sagesse et mysticisme.</p>
+        </div>
+    </footer>
+
+    <!-- Bouton WhatsApp Flottant -->
+    <a href="https://wa.me/22896342801" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Animation simple au scroll pour les cartes
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.product-card, .article-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'all 0.6s ease-out';
+                observer.observe(el);
+            });
+        });
+
+        // Gestion des clics sur "Lire la suite" pour simulation
+        document.querySelectorAll('.read-more').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                alert("L'article complet sera disponible prochainement dans la bibliothèque de L'Arcane des Cieux.");
+            });
+        });
+    </script>
+</body>
+</html>
